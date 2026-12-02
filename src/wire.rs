@@ -1,5 +1,6 @@
-// SPDX-License-Identifier: BSD-2-Clause
 // Copyright (c) 2026 Faraz Vahedi <kfv@FreeBSD.org>
+//
+// SPDX-License-Identifier: BSD-2-Clause
 
 //! The wire format, without a transport: for callers that send requests
 //! through an HTTP client of their own.

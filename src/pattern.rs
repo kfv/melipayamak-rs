@@ -1,5 +1,6 @@
-// SPDX-License-Identifier: BSD-2-Clause
 // Copyright (c) 2026 Faraz Vahedi <kfv@FreeBSD.org>
+//
+// SPDX-License-Identifier: BSD-2-Clause
 
 //! Managing the account's patterns (الگوی خدماتی), the approved texts that
 //! [`Client::send_pattern`] fills in (`/api/ShareService/…`).
